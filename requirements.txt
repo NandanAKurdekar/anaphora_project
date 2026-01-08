@@ -1,0 +1,11 @@
+# requirements.txt
+streamlit
+spacy
+nltk
+pandas
+numpy
+scikit-learn
+transformers
+torch
+matplotlib
+seaborn
